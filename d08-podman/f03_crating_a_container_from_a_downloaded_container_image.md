@@ -1,10 +1,24 @@
 
-
-
 ```bash
 podman run \
   --detach \
   --publish 8080:80 \
   --name nginx-container-01 \
-  nginx
+  docker.io/library/nginx:latest 
+```
+
+You'll get an ID number after creating the container:
+
+820f841c959aef96447a79396806bdcf29a99f067e497b6d191ae1e4e0ec4620
+
+You don't need to save this, you can just use the name you specified after
+the `--name` flag
+
+Run `podman ps` (only running container)
+
+podman ps -a (all running containers)
+
+To stop the container:
+```
+podman stop nginx-container-01
 ```
