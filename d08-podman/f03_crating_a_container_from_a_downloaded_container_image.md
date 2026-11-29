@@ -42,3 +42,20 @@ Go to this link:
 ```
 http//localhost:8080
 ```
+
+______________
+
+```bash
+podman run \
+  --detach \
+  --publish 8080:80 \
+  --name rhel-10-3-instance-01 \
+  docker.io/redhat/ubi10:10.3 \
+  sleep infinity
+```
+
+remove a container
+
+```bash
+podman rm rhel-10-3-instance-01
+```
