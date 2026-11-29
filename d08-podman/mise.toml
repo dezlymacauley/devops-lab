@@ -1,0 +1,7 @@
+[shell_alias]
+menu = "echo; mise shell-alias ls; echo"
+
+pm = "podman"
+img = "podman images"
+con = '{% raw %}podman ps -a --format "table {{.Names}}\t{{.Status}}\t{{.Ports}}"{% endraw %}'
+#______________________________________________________________________________

@@ -22,3 +22,23 @@ To stop the container:
 ```
 podman stop nginx-container-01
 ```
+
+To start
+```
+podman start nginx-container-01
+```
+
+Only the names:
+```
+podman ps -a --format "{{.Names}}"
+```
+
+Names and status:
+```
+podman ps -a --format "table {{.Names}}\t{{.Status}}\t{{.Ports}}"
+```
+
+Go to this link:
+```
+http//localhost:8080
+```
